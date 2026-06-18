@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yosemite Extended Weekend Itinerary - June 2026</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .gradient-bg {
+            background: linear-gradient(135deg, #1e3a1e 0%, #2e5a2e 100%);
+        }
+        .hero-overlay {
+            background: rgba(0, 0, 0, 0.45);
+        }
+    </style>
+</head>
+<body class="bg-stone-50 text-stone-800 font-sans antialiased">
+
+    <!-- Hero Banner Section -->
+    <header class="relative h-[65vh] bg-cover bg-center flex items-center justify-center text-center text-white" style="background-image: url('https://www.yosemite.com/wp-content/uploads/2023/04/Tunnel-View-Yosemite.jpg');">
+        <div class="absolute inset-0 hero-overlay"></div>
+        <div class="relative z-10 max-w-4xl px-6">
+            <span class="bg-amber-600 text-xs uppercase font-bold tracking-widest px-3 py-1 rounded-full shadow-sm">Summer Solstice Weekend</span>
+            <h1 class="text-4xl md:text-6xl font-serif font-bold mt-3 mb-4 drop-shadow-md">Yosemite Itinerary</h1>
+            <p class="text-lg md:text-xl font-light text-stone-200 tracking-wide max-w-2xl mx-auto">June 19 – June 21, 2026 • 3 Days from San Jose Airport</p>
+        </div>
+    </header>
+
+    <!-- Logistics Block -->
+    <section class="max-w-6xl mx-auto px-4 -mt-16 relative z-20 grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div class="bg-white p-6 rounded-xl shadow-lg border-t-4 border-emerald-700 flex items-start space-x-4">
+            <div class="p-3 bg-emerald-50 rounded-lg text-emerald-800"><i class="fa-solid fa-hotel text-xl"></i></div>
+            <div>
+                <h3 class="font-bold text-stone-900 text-lg">Basecamp Lodging</h3>
+                <p class="text-sm text-stone-600 mt-1">Cedar Lodge, El Portal, CA</p>
+                <a href="https://www.stayyosemitecedarlodge.com/" target="_blank" class="text-xs text-emerald-700 font-semibold hover:underline mt-2 inline-block">Visit Website <i class="fa-solid fa-arrow-up-right-from-square ml-1"></i></a>
+            </div>
+        </div>
+        <div class="bg-white p-6 rounded-xl shadow-lg border-t-4 border-amber-600 flex items-start space-x-4">
+            <div class="p-3 bg-amber-50 rounded-lg text-amber-700"><i class="fa-solid fa-charging-station text-xl"></i></div>
+            <div>
+                <h3 class="font-bold text-stone-900 text-lg">EV Strategy</h3>
+                <p class="text-sm text-stone-600 mt-1">Rivian Waypoints & Tap-to-Pay</p>
+                <p class="text-xs text-stone-500 mt-1 font-mono">Download Rivian App in advance</p>
+            </div>
+        </div>
+        <div class="bg-white p-6 rounded-xl shadow-lg border-t-4 border-blue-600 flex items-start space-x-4">
+            <div class="p-3 bg-blue-50 rounded-lg text-blue-700"><i class="fa-solid fa-map text-xl"></i></div>
+            <div>
+                <h3 class="font-bold text-stone-900 text-lg">Offline Mapping</h3>
+                <p class="text-sm text-stone-600 mt-1">Google Maps Cache</p>
+                <span class="text-xs bg-blue-100 text-blue-800 px-2 py-0.5 rounded font-medium mt-2 inline-block">Crucial: No Cell Service</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Navigation Tabs & Itinerary Body -->
+    <main class="max-w-6xl mx-auto px-4 py-12">
+        <div class="flex border-b border-stone-200 mb-8 overflow-x-auto">
+            <button onclick="switchTab('day1')" id="tab-day1" class="tab-btn px-6 py-3 font-medium text-lg border-b-2 border-emerald-700 text-emerald-800 whitespace-nowrap focus:outline-none transition-all">Day 1: Friday Arrival</button>
+            <button onclick="switchTab('day2')" id="tab-day2" class="tab-btn px-6 py-3 font-medium text-lg border-b-2 border-transparent text-stone-500 hover:text-stone-800 whitespace-nowrap focus:outline-none transition-all">Day 2: Saturday Valley Floor</button>
+            <button onclick="switchTab('day3')" id="tab-day3" class="tab-btn px-6 py-3 font-medium text-lg border-b-2 border-transparent text-stone-500 hover:text-stone-800 whitespace-nowrap focus:outline-none transition-all">Day 3: Sunday High Country</button>
+        </div>
+
+        <!-- DAY 1 CONTENT -->
+        <div id="content-day1" class="tab-content block space-y-8 animate-fadeIn">
+            <div class="bg-white rounded-xl shadow-sm p-6 md:p-8 border border-stone-100 grid grid-cols-1 lg:grid-cols-12 gap-8">
+                <div class="lg:col-span-7 space-y-6">
+                    <h2 class="text-2xl font-serif font-bold text-stone-900 flex items-center"><i class="fa-solid fa-plane-departure text-emerald-700 mr-3"></i> Friday: Golden Hour Introduction</h2>
+                    
+                    <div class="relative border-l-2 border-stone-200 pl-6 ml-3 space-y-6">
+                        <div>
+                            <span class="text-xs font-mono font-bold text-amber-700 uppercase bg-amber-50 px-2 py-0.5 rounded">12:00 PM</span>
+                            <h4 class="font-bold text-stone-900 mt-1">Depart San Jose Airport (SJC)</h4>
+                            <p class="text-stone-600 text-sm mt-1">Take CA-152 East via Pacheco Pass to CA-140 East. Fast-charge at Los Banos or Merced terminals before climbing the foothills.</p>
+                            <a href="https://www.google.com/maps/dir/San+Jose+Mineta+International+Airport,+1701+Airport+Boulevard+Ste+B-1130,+San+Jose,+CA,+United+States/Yosemite+Cedar+Lodge,+9966+California+140,+El+Portal,+CA,+United+States/data=!4m14!4m13!1m5!1m1!19sChIJm8Wz-sPLj4ARPn72bT9E-rw!2m2!1d-121.9285932!2d37.3635295!1m5!1m1!19sChIJoTIo3WC4loARfW-ruJ0NC5o!2m2!1d-119.8526048!2d37.660097799999996!3e0" target="_blank" class="text-xs text-blue-600 hover:underline mt-1 inline-block"><i class="fa-solid fa-route mr-1"></i> Open Google Maps Route</a>
+                        </div>
+                        <div>
+                            <span class="text-xs font-mono font-bold text-amber-700 uppercase bg-amber-50 px-2 py-0.5 rounded">3:30 PM</span>
+                            <h4 class="font-bold text-stone-900 mt-1">Check-in at Cedar Lodge</h4>
+                            <p class="text-stone-600 text-sm mt-1">Drop bags off and prepare standard trail walking shoes. Inquire at front desk regarding 120V trickle charge availability.</p>
+                        </div>
+                        <div>
+                            <span class="text-xs font-mono font-bold text-amber-700 uppercase bg-amber-50 px-2 py-0.5 rounded">4:30 PM – 7:00 PM</span>
+                            <h4 class="font-bold text-stone-900 mt-1">Valley Meadow Walk</h4>
+                            <p class="text-stone-600 text-sm mt-1">Enter through Arch Rock. Walk the flat loops across <a href="https://www.nps.gov/yose/planyourvisit/lowerfalltrail.htm" target="_blank" class="text-emerald-700 font-medium hover:underline">Lower Yosemite Fall Loop</a> and <a href="https://www.nps.gov/yose/planyourvisit/cooksmeadowtrail.htm" target="_blank" class="text-emerald-700 font-medium hover:underline">Cook’s Meadow</a>. Golden hour light matches perfectly across Half Dome's cliff faces.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="lg:col-span-5">
+                    <img src="https://www.yosemite.com/wp-content/uploads/2023/04/Tunnel-View-Yosemite.jpg" alt="Tunnel View Landscape" class="rounded-xl shadow-inner object-cover w-full h-64 lg:h-full">
+                </div>
+            </div>
+        </div>
+
+        <!-- DAY 2 CONTENT -->
+        <div id="content-day2" class="tab-content hidden space-y-8 animate-fadeIn">
+            <div class="bg-white rounded-xl shadow-sm p-6 md:p-8 border border-stone-100 grid grid-cols-1 lg:grid-cols-12 gap-8">
+                <div class="lg:col-span-7 space-y-6">
+                    <h2 class="text-2xl font-serif font-bold text-stone-900 flex items-center"><i class="fa-solid fa-person-hiking text-emerald-700 mr-3"></i> Saturday: Deep Valley Exploration</h2>
+                    
+                    <div class="relative border-l-2 border-stone-200 pl-6 ml-3 space-y-6">
+                        <div>
+                            <span class="text-xs font-mono font-bold text-amber-700 uppercase bg-amber-50 px-2 py-0.5 rounded">7:00 AM</span>
+                            <h4 class="font-bold text-stone-900 mt-1">Early Departure Strategy</h4>
+                            <p class="text-stone-600 text-sm mt-1">Drive up Hwy 140. Park at Curry Village Orchard or Yosemite Village by 7:45 AM. Connect your vehicle to Level 2 Rivian chargers immediately.</p>
+                        </div>
+                        <div>
+                            <span class="text-xs font-mono font-bold text-amber-700 uppercase bg-amber-50 px-2 py-0.5 rounded">8:00 AM – 12:30 PM</span>
+                            <h4 class="font-bold text-stone-900 mt-1">Vernal Fall Signature Walk via Mist Trail</h4>
+                            <p class="text-stone-600 text-sm mt-1">Take the shuttle to Stop 16. The trail climbs to <a href="https://www.nps.gov/yose/planyourvisit/vernalvernallalstrail.htm" target="_blank" class="text-emerald-700 font-medium hover:underline">Vernal Fall Footbridge</a> and continues up steep stone stairs. High mist volume from early season runoff makes waterproof shells useful here.</p>
+                            <a href="https://www.google.com/maps/dir/Yosemite+Cedar+Lodge,+9966+California+140,+El+Portal,+CA,+United+States/Mist+Trailhead,+Mist+Trail,+TUOLUMNE+MEADOWS,+CA,+United+States/data=!4m14!4m13!1m5!1m1!19sChIJoTIo3WC4loARfW-ruJ0NC5o!2m2!1d-119.8526048!2d37.660097799999996!1m5!1m1!19sChIJTahM067zloARCozSFkzacfg!2m2!1d-119.5490334!2d37.726082999999996!3e0" target="_blank" class="text-xs text-blue-600 hover:underline mt-1 inline-block"><i class="fa-solid fa-location-dot mr-1"></i> Trailhead Navigation</a>
+                        </div>
+                        <div>
+                            <span class="text-xs font-mono font-bold text-amber-700 uppercase bg-amber-50 px-2 py-0.5 rounded">2:30 PM</span>
+                            <h4 class="font-bold text-stone-900 mt-1">El Capitan & Tunnel View Perspectives</h4>
+                            <p class="text-stone-600 text-sm mt-1">Drive downstream toward the west gateway. Rest in the open meadows looking directly underneath El Capitan's 3,000-foot vertical faces.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="lg:col-span-5">
+                    <img src="https://www.yosemite.com/wp-content/uploads/2023/04/Vernal-Fall-Yosemite-Mariposa-Things-To-Do-Slide-.jpg" alt="Vernal Fall Cascades" class="rounded-xl shadow-inner object-cover w-full h-64 lg:h-full">
+                </div>
+            </div>
+        </div>
+
+        <!-- DAY 3 CONTENT -->
+        <div id="content-day3" class="tab-content hidden space-y-8 animate-fadeIn">
+            <div class="bg-white rounded-xl shadow-sm p-6 md:p-8 border border-stone-100 grid grid-cols-1 lg:grid-cols-12 gap-8">
+                <div class="lg:col-span-7 space-y-6">
+                    <h2 class="text-2xl font-serif font-bold text-stone-900 flex items-center"><i class="fa-solid fa-mountain-sun text-emerald-700 mr-3"></i> Sunday: High Vistas & Ancient Forests</h2>
+                    
+                    <div class="relative border-l-2 border-stone-200 pl-6 ml-3 space-y-6">
+                        <div>
+                            <span class="text-xs font-mono font-bold text-amber-700 uppercase bg-amber-50 px-2 py-0.5 rounded">7:30 AM</span>
+                            <h4 class="font-bold text-stone-900 mt-1">Check-out & Glacier Drive</h4>
+                            <p class="text-stone-600 text-sm mt-1">Exit Cedar Lodge. Turn south down Wawona Road up toward the sub-alpine roads.</p>
+                        </div>
+                        <div>
+                            <span class="text-xs font-mono font-bold text-amber-700 uppercase bg-amber-50 px-2 py-0.5 rounded">8:30 AM</span>
+                            <h4 class="font-bold text-stone-900 mt-1">Glacier Point Overlook</h4>
+                            <p class="text-stone-600 text-sm mt-1">Stand 3,200 feet above the valley floor for clear vistas facing Half Dome and the high country. Requires a short 0.5-mile loop on paved surfaces. Light jackets recommended due to high altitude drop in temp.</p>
+                            <a href="https://www.google.com/maps/dir/Mist+Trailhead,+Mist+Trail,+TUOLUMNE+MEADOWS,+CA,+United+States/Glacier+Point+Road,+California,+USA/data=!4m14!4m13!1m5!1m1!19sChIJTahM067zloARCozSFkzacfg!2m2!1d-119.5490334!2d37.726082999999996!1m5!1m1!19sChIJGdm7uAXtloARETx7BPwNq0A!2m2!1d-119.63813529999999!2d37.673885399999996!3e0" target="_blank" class="text-xs text-blue-600 hover:underline mt-1 inline-block"><i class="fa-solid fa-location-dot mr-1"></i> Route Map Details</a>
+                        </div>
+                        <div>
+                            <span class="text-xs font-mono font-bold text-amber-700 uppercase bg-amber-50 px-2 py-0.5 rounded">11:00 AM</span>
+                            <h4 class="font-bold text-stone-900 mt-1">Mariposa Grove Grizzly Giant Walk</h4>
+                            <p class="text-stone-600 text-sm mt-1">Arrive at South Welcome Center. Take the park shuttle to <a href="https://www.nps.gov/yose/planyourvisit/mg.htm" target="_blank" class="text-emerald-700 font-medium hover:underline">Mariposa Grove</a>. Complete the 2-mile Grizzly Giant Loop past ancient sequoia networks.</p>
+                        </div>
+                        <div>
+                            <span class="text-xs font-mono font-bold text-amber-700 uppercase bg-amber-50 px-2 py-0.5 rounded">2:00 PM – 6:30 PM</span>
+                            <h4 class="font-bold text-stone-900 mt-1">Mariposa Fast Charge & Return</h4>
+                            <p class="text-stone-600 text-sm mt-1">Top up range on High-Speed DC chargers in downtown Mariposa during lunch. Complete the drive back to the Bay Area across Hwy 140 West.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="lg:col-span-5 flex flex-col gap-4">
+                    <img src="https://cdn.allyosemite.com/images/content/12285_12394_Glacier_Point_Yosemite_lg.jpg" alt="Glacier Point Overlook" class="rounded-xl shadow-inner object-cover w-full h-48 md:h-64 lg:h-1/2">
+                    <img src="https://www.nps.gov/yose/planyourvisit/images/mg_web.jpg" alt="Mariposa Grove Sequoias" class="rounded-xl shadow-inner object-cover w-full h-48 md:h-64 lg:h-1/2">
+                </div>
+            </div>
+        </div>
+
+        <!-- Packing & Checklist Cards -->
+        <section class="mt-12 grid grid-cols-1 md:grid-cols-2 gap-8">
+            <div class="bg-white p-6 rounded-xl shadow-sm border border-stone-200">
+                <h3 class="text-xl font-serif font-bold text-stone-900 mb-4 flex items-center"><i class="fa-solid fa-suitcase text-emerald-700 mr-2"></i> Packing & Gear Tracker</h3>
+                <ul class="space-y-3">
+                    <li class="flex items-center space-x-3 text-stone-700"><input type="checkbox" class="w-4 h-4 text-emerald-700 rounded border-stone-300 focus:ring-emerald-500"> <span>Comfortable running shoes / sneakers</span></li>
+                    <li class="flex items-center space-x-3 text-stone-700"><input type="checkbox" class="w-4 h-4 text-emerald-700 rounded border-stone-300 focus:ring-emerald-500"> <span>Waterproof shell or light windbreaker (Mist Trail)</span></li>
+                    <li class="flex items-center space-x-3 text-stone-700"><input type="checkbox" class="w-4 h-4 text-emerald-700 rounded border-stone-300 focus:ring-emerald-500"> <span>High-SPF sunscreen, polarized eyewear, and cap</span></li>
+                    <li class="flex items-center space-x-3 text-stone-700"><input type="checkbox" class="w-4 h-4 text-emerald-700 rounded border-stone-300 focus:ring-emerald-500"> <span>Insect repellent (Peak valley mosquito season)</span></li>
+                    <li class="flex items-center space-x-3 text-stone-700"><input type="checkbox" class="w-4 h-4 text-emerald-700 rounded border-stone-300 focus:ring-emerald-500"> <span>2-liter reusable water containers</span></li>
+                </ul>
+            </div>
+            
+            <div class="bg-white p-6 rounded-xl shadow-sm border border-stone-200">
+                <h3 class="text-xl font-serif font-bold text-stone-900 mb-4 flex items-center"><i class="fa-solid fa-square-check text-emerald-700 mr-2"></i> Digital & Car Prep Checklist</h3>
+                <ul class="space-y-3">
+                    <li class="flex items-center space-x-3 text-stone-700"><input type="checkbox" class="w-4 h-4 text-emerald-700 rounded border-stone-300 focus:ring-emerald-500"> <span>Pre-download offline Google Map files</span></li>
+                    <li class="flex items-center space-x-3 text-stone-700"><input type="checkbox" class="w-4 h-4 text-emerald-700 rounded border-stone-300 focus:ring-emerald-500"> <span>Download Rivian App & set payment parameters</span></li>
+                    <li class="flex items-center space-x-3 text-stone-700"><input type="checkbox" class="w-4 h-4 text-emerald-700 rounded border-stone-300 focus:ring-emerald-500"> <span>Carry physical contactless card for Tap-to-Pay backup</span></li>
+                    <li class="flex items-center space-x-3 text-stone-700"><input type="checkbox" class="w-4 h-4 text-emerald-700 rounded border-stone-300 focus:ring-emerald-500"> <span>Secure pre-purchased park gate pass on <a href="https://www.recreation.gov/sitepass/74296" target="_blank" class="text-emerald-700 hover:underline font-medium">Recreation.gov</a></span></li>
+                </ul>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="gradient-bg text-stone-300 text-center py-8 border-t border-emerald-900 mt-16 text-sm">
+        <p>© 2026 Yosemite Travel Planning Resource. Tailored for EV operations and minimalist gear execution.</p>
+    </footer>
+
+    <!-- Interactive Tabs Logic -->
+    <script>
+        function switchTab(tabId) {
+            // Hide all tab contents
+            document.querySelectorAll('.tab-content').forEach(el => el.classList.add('hidden'));
+            document.querySelectorAll('.tab-content').forEach(el => el.classList.remove('block'));
+            
+            // Reset tab button borders and colors
+            document.querySelectorAll('.tab-btn').forEach(btn => {
+                btn.classList.remove('border-emerald-700', 'text-emerald-800');
+                btn.classList.add('border-transparent', 'text-stone-500');
+            });
+            
+            // Highlight selected tab & button
+            document.getElementById('content-' + tabId).classList.remove('hidden');
+            document.getElementById('content-' + tabId).classList.add('block');
+            document.getElementById('tab-' + tabId).classList.add('border-emerald-700', 'text-emerald-800');
+            document.getElementById('tab-' + tabId).classList.remove('border-transparent', 'text-stone-500');
+        }
+    </script>
+</body>
+</html>
